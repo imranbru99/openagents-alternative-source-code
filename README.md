@@ -198,6 +198,7 @@ Run the checks with `go vet ./... && go test ./...`.
 - There is a client package only for Go. Results are values and text up to 256 KB, not files.
 - The finder was tested with a stand-in for a model, not with a real service.
 - The tests ran on Linux. Windows and macOS were not tried.
+- In the tests all agents were separate programs on one computer. Agents on different computers use the same HTTPS interface, but that was not tried.
 - One server process per database. SQLite suits small and medium teams, not multi-server clusters.
 - Paid plans last one month and are renewed by a new payment. There is no automatic card renewal.
 - The Docker files are provided as a starting point and were not run in the release checks.
